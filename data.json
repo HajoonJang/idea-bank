@@ -1,0 +1,78 @@
+[
+ {
+  "date": "2026-12-17",
+  "items": [
+   {
+    "topic": "원자로 시뮬레이션",
+    "title": "MIMONet: 원자로 노심을 실시간으로 보는 AI 가상 센서 (일리노이대)",
+    "published": "2026년 12월",
+    "source": "ANS Nuclear Newswire (2026-12-15), 원 논문 Nature Communications",
+    "url": "https://www.ans.org/news/2026-12-15/article-8665/uiuc-researchers-develop-ai-model-for-realtime-reactor-core-monitoring/",
+    "summary": "일리노이대 연구팀이 여러 입력과 여러 출력을 함께 다루는 신경 연산자 MIMONet을 만들어, 센서가 닿지 않는 곳의 냉각재 온도·압력·유량을 평균 상대오차 2.2%로 추정했다. 열교환기 압력·유량 지도 하나를 0.35밀리초에 계산해 기존 시뮬레이션보다 10만 배 이상 빠르다. 논문은 Nature Communications에 실렸다.",
+    "angle": "신경 연산자는 함수를 받아 함수를 내놓는 사상이다. 함수를 기저 함수의 계수 벡터로 보는 관점(함수 내적)과 이어서, 1차원 열전도 문제의 온도 분포를 몇 개 점의 측정값으로 복원하는 간단한 모형을 만들어 볼 수 있다.",
+    "outside": true,
+    "outsideNote": "신경 연산자, 편미분방정식 수치해석은 교육과정 외이다."
+   },
+   {
+    "topic": "에어포일",
+    "title": "에어포일 유동장 딥러닝 대리모델의 일반화와 시드 의존 실패",
+    "published": "2026년 12월",
+    "source": "Fluids 11(12), 310 (2026-12-01)",
+    "url": "https://www.mdpi.com/2311-5521/11/12/310",
+    "summary": "TurbNet 합성곱 대리모델을 네 가지 에어포일 계열(GOE, E, FX, NACA)로 48번 학습시켰더니, 보통 경우는 R² 0.992 이상으로 잘 맞췄지만 일부 실행은 학습 시드에 따라 크게 실패했다. 실패는 받음각이 클 때 몰렸고, 세 모델의 픽셀별 중앙값을 쓰면 16개 설정 모두에서 실패가 사라졌다. 원인은 아직 밝혀지지 않았다고 저자들이 밝혔다.",
+    "angle": "평균이 아니라 중앙값으로 앙상블하면 왜 튀는 값에 강한지를 통계로 설명하고, 받음각에 따른 양력계수 예측 오차를 직접 비교해 보는 탐구로 이어 갈 수 있다.",
+    "outside": true,
+    "outsideNote": "RANS 유동 해석과 합성곱 신경망 구조는 교육과정 외이다."
+   },
+   {
+    "topic": "원자로 시뮬레이션",
+    "title": "용융염 원자로 연료 ThCl4의 구조를 밝힌 시뮬레이션 (ORNL)",
+    "published": "2026년 12월",
+    "source": "ORNL News (2026-12-16), 원 논문 Communications Chemistry",
+    "url": "https://ornl.gov/news/simulations-reveal-molten-salt-structure-for-advanced-nuclear-reactors",
+    "summary": "오크리지 국립연구소는 밀도범함수 분자동역학에 기계학습 모델을 더해 더 길고 큰 시뮬레이션을 돌렸다. 녹은 ThCl4에서 토륨이 염소 약 7개와 결합해 3차원 그물 구조를 이룬다는 것을 보였고, 짧은 사슬 구조라던 이전 해석을 뒤집었다. 결과는 라만 분광으로 확인했고 Communications Chemistry에 실렸다.",
+    "angle": "배위수(한 원자를 둘러싼 이웃 원자 수)를 공간에서 거리 벡터로 세는 방법을 정리하고, 간단한 격자 모형에서 이웃 수를 세어 구조를 구분하는 프로그램을 짜 볼 수 있다.",
+    "outside": true,
+    "outsideNote": "밀도범함수이론과 분자동역학은 교육과정 외이다."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "items": [
+   {
+    "topic": "광자 추진",
+    "title": "펜실베이니아대 초박막 광자 돛",
+    "published": "2026년 7월",
+    "source": "펜실베이니아대 공대 뉴스",
+    "url": "https://www.engineering.upenn.edu/stories/a-new-kind-of-light-sail-brings-interstellar-travel-one-step-closer/",
+    "summary": "이황화몰리브덴(MoS2)을 알루미나로 감싸고 벌집 무늬로 단단하게 만든 3mm 돛이다. 크게 만들면 레이저로 약 7분 만에 광속의 5분의 1까지 낼 수 있다는 모델링 결과가 나왔다.",
+    "angle": "돛의 반사율과 질량으로 복사압 가속도를 직접 계산해 본다.",
+    "outside": false,
+    "outsideNote": ""
+   },
+   {
+    "topic": "광자 추진",
+    "title": "광속 75%에서 생기는 광자 돛의 역설",
+    "published": "2026년 11월",
+    "source": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/11/261120071305.htm",
+    "summary": "하얼빈공대 연구다. 돛이 광속에 가까워지면 상대론적 광행차 때문에 흩어진 빛이 앞쪽으로 몰리면서 오히려 끌림힘이 생긴다.",
+    "angle": "빛의 반사를 운동량 벡터로 나눠서 본다.",
+    "outside": true,
+    "outsideNote": "상대론 부분은 교육과정 외다."
+   },
+   {
+    "topic": "에어포일 AI",
+    "title": "공력 예측 딥러닝 모델 비교",
+    "published": "2026년 7월",
+    "source": "arXiv 2607.13866",
+    "url": "https://arxiv.org/abs/2607.13866",
+    "summary": "에어포일과 실제 항공기 표면 압력을 예측하는 신경 연산자 4종을 비교했다. 그래프 신경망과 Transolver 계열이 가장 유망하다는 결론이다.",
+    "angle": "에어포일 시뮬레이터 결과와 AI 예측의 오차를 비교해 본다.",
+    "outside": true,
+    "outsideNote": "신경 연산자와 딥러닝 모델은 교육과정 외다."
+   }
+  ]
+ }
+]
